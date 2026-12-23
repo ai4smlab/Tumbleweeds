@@ -127,7 +127,3 @@ The paper is under review. Until it is published, please cite it as:
             Safety-Critical Intelligent Transportation Systems}
 }
 ```
-
-## Contact
-
-AI for Smart Mobility Lab, IRC for Smart Mobility and Logistics, KFUPM, Saudi Arabia.
