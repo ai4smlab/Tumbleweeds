@@ -7,10 +7,9 @@
 </p>
 
 <p>
-<sup>1</sup> IRC for Smart Mobility and Logistics and Electrical Engineering Department,<br>
-King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia<br>
-<sup>2</sup> AI for Smart Mobility Lab, IRC for Smart Mobility and Logistics, and Department of Industrial and Systems Engineering,<br>
-KFUPM, Saudi Arabia
+<sup>1</sup> IRC for Smart Mobility and Logistics and Department of Electrical Engineering<br>
+<sup>2</sup> AI for Smart Mobility Lab, IRC for Smart Mobility and Logistics, and Department of Industrial and Systems Engineering<br>
+King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia
 </p>
 
 <p>
@@ -20,7 +19,7 @@ Special Issue: Risk-Aware Perception and Scene Understanding for Safety-Critical
 
 <br>
 
-<a href="https://ai4smlab.github.io/Tumbleweeds/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Open%20the%20Interactive%20Dashboard-027E40?style=for-the-badge" alt="Open the Interactive Dashboard" height="44"></a>
+<a href="https://ai4smlab.github.io/Tumbleweeds/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Open%20the%20Interactive%20Dashboard-00629B?style=for-the-badge" alt="Open the Interactive Dashboard" height="44"></a>
 
 <p><b><a href="https://ai4smlab.github.io/Tumbleweeds/">ai4smlab.github.io/Tumbleweeds</a></b></p>
 
