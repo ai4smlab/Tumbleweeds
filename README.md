@@ -13,6 +13,11 @@ King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia<br>
 KFUPM, Saudi Arabia
 </p>
 
+<p>
+<i>Submitted to the IEEE Transactions on Intelligent Transportation Systems (T-ITS)<br>
+Special Issue: Risk-Aware Perception and Scene Understanding for Safety-Critical Intelligent Transportation Systems, 2026</i>
+</p>
+
 <br>
 
 <a href="https://ai4smlab.github.io/Tumbleweeds/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Open%20the%20Interactive%20Dashboard-027E40?style=for-the-badge" alt="Open the Interactive Dashboard" height="44"></a>
@@ -111,13 +116,16 @@ web3 is CC BY-NC-ND, so showing it with detection boxes drawn on it requires the
 
 ## Citation
 
-If you use these results, please cite the paper:
+The paper is under review. Until it is published, please cite it as:
 
 ```bibtex
-@unpublished{alfarraj_khamis_tumbleweed,
+@unpublished{alfarraj_khamis_tumbleweed_2026,
   title  = {Vision-based Tumbleweed Detection for Assisted and Automated Driving Systems},
   author = {Alfarraj, Motaz and Khamis, Alaa},
-  note   = {IRC for Smart Mobility and Logistics, King Fahd University of Petroleum and Minerals}
+  year   = {2026},
+  note   = {Submitted to IEEE Transactions on Intelligent Transportation Systems,
+            Special Issue on Risk-Aware Perception and Scene Understanding for
+            Safety-Critical Intelligent Transportation Systems}
 }
 ```
 
