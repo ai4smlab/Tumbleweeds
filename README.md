@@ -32,19 +32,18 @@ This repository holds the interactive results dashboard for the paper. It compar
 
 ## Interactive dashboard
 
-> **[Open the dashboard](https://ai4smlab.github.io/Tumbleweeds/)** to explore every result in your browser. You can also jump straight to a section: [Ranking](https://ai4smlab.github.io/Tumbleweeds/#ranking) · [Boxes](https://ai4smlab.github.io/Tumbleweeds/#boxes) · [Table](https://ai4smlab.github.io/Tumbleweeds/#table) · [Display images](https://ai4smlab.github.io/Tumbleweeds/#display) · [Notes](https://ai4smlab.github.io/Tumbleweeds/#notes)
+> **[Open the dashboard](https://ai4smlab.github.io/Tumbleweeds/)** to explore every result in your browser. You can also jump straight to a section: [Ranking](https://ai4smlab.github.io/Tumbleweeds/#ranking) · [Table](https://ai4smlab.github.io/Tumbleweeds/#table) · [Display images](https://ai4smlab.github.io/Tumbleweeds/#display) · [Notes](https://ai4smlab.github.io/Tumbleweeds/#notes)
 
-The page has five sections:
+The page has four sections:
 
 | Section | What it shows |
 |---|---|
 | **Ranking** | All 40 models ranked by Acc, AP50, FAR, FNR or mIoU, with 95% intervals, the three folds, or the four threshold rules. Side charts show the gain from training, misses against false boxes, and accuracy against GFLOPs, time and price. |
-| **Boxes** | An image viewer that draws the boxes of any two models side by side on every scored image, with filters for misses, false boxes and images where the two models differ. |
 | **Table** | Every number, sortable by any column, with a button that copies the table for Excel or Word. |
 | **Display images** | What all 40 models draw on 4 web photos that were never used for training, tuning or scoring. |
 | **Notes** | How the data, measures, thresholds, timing and prices were defined. |
 
-Click any model name to open its boxes in the viewer. Links to a section work directly, for example `index.html#ranking`.
+Click any model name to jump to its boxes on the display images, and click a display image to see it large. Links to a section work directly, for example `index.html#ranking`.
 
 ## Benchmark at a glance
 
@@ -77,8 +76,7 @@ index.html          the dashboard: HTML, CSS, JavaScript and an embedded copy of
 data/models.json    scores, intervals, folds, cost and threshold of every model
 data/frames.json    the 114 scored images: size, fold, region of interest, labels
 data/boxes.json     every model's boxes on every scored image and display image
-t/                  thumbnails of the images
-v/                  full-size images shown in the viewer
+v/                  the 4 display images (web1 to web4), under Creative Commons licenses
 .nojekyll           tells GitHub Pages to serve the files as they are
 ```
 
@@ -86,7 +84,7 @@ The page needs no build step and no API key. It loads only the Overpass font fro
 
 ## Viewing locally
 
-Double-click `index.html`. The data is embedded in the page, so it works straight from disk as long as the `t/` and `v/` image folders sit beside it. A local web server works too:
+Double-click `index.html`. The data is embedded in the page, so it works straight from disk as long as the `v/` folder sits beside it. A local web server works too:
 
 ```powershell
 python -m http.server 8000
@@ -102,6 +100,8 @@ Then open <http://localhost:8000>.
 4. The dashboard is served at <https://ai4smlab.github.io/Tumbleweeds/>.
 
 ## Image credits
+
+The 114 scored images come from road videos and photos whose copyright does not allow redistribution, so they are not included here. Their scores, labels and model boxes are in `data/`. The dashboard shows images only for the four display photos below.
 
 The four display images are web photos used only for illustration:
 
