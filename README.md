@@ -1,15 +1,35 @@
-# Vision-based Tumbleweed Detection for Assisted and Automated Driving Systems
+<div align="center">
 
-**Motaz Alfarraj**<sup>1</sup> and **Alaa Khamis**<sup>2</sup>
+<h1>Vision-based Tumbleweed Detection for Assisted and Automated Driving Systems</h1>
 
-<sup>1</sup> IRC for Smart Mobility and Logistics and Electrical Engineering Department, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia
-<sup>2</sup> AI for Smart Mobility Lab, IRC for Smart Mobility and Logistics, and Department of Industrial and Systems Engineering, KFUPM, Saudi Arabia
+<p>
+<b>Motaz Alfarraj</b><sup>1</sup> and <b>Alaa Khamis</b><sup>2</sup>
+</p>
+
+<p>
+<sup>1</sup> IRC for Smart Mobility and Logistics and Electrical Engineering Department,<br>
+King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia<br>
+<sup>2</sup> AI for Smart Mobility Lab, IRC for Smart Mobility and Logistics, and Department of Industrial and Systems Engineering,<br>
+KFUPM, Saudi Arabia
+</p>
+
+<br>
+
+<a href="https://ai4smlab.github.io/Tumbleweeds/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Open%20the%20Interactive%20Dashboard-027E40?style=for-the-badge" alt="Open the Interactive Dashboard" height="44"></a>
+
+<p><b><a href="https://ai4smlab.github.io/Tumbleweeds/">ai4smlab.github.io/Tumbleweeds</a></b></p>
+
+</div>
+
+---
 
 This repository holds the interactive results dashboard for the paper. It compares 40 object detectors and vision-language models on detecting tumbleweeds on the road, from driving footage, still photos and AI-generated images.
 
 ## Interactive dashboard
 
-Open `index.html` through GitHub Pages (see [Hosting](#hosting-on-github-pages)). The page has five sections:
+> **[Open the dashboard](https://ai4smlab.github.io/Tumbleweeds/)** to explore every result in your browser. You can also jump straight to a section: [Ranking](https://ai4smlab.github.io/Tumbleweeds/#ranking) · [Boxes](https://ai4smlab.github.io/Tumbleweeds/#boxes) · [Table](https://ai4smlab.github.io/Tumbleweeds/#table) · [Display images](https://ai4smlab.github.io/Tumbleweeds/#display) · [Notes](https://ai4smlab.github.io/Tumbleweeds/#notes)
+
+The page has five sections:
 
 | Section | What it shows |
 |---|---|
@@ -74,7 +94,7 @@ Then open <http://localhost:8000>.
 1. Push the contents of this folder to a GitHub repository.
 2. In the repository, open **Settings > Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, then select `main` and the `/ (root)` folder.
-4. The dashboard will be served at `https://<user>.github.io/<repository>/`.
+4. The dashboard is served at <https://ai4smlab.github.io/Tumbleweeds/>.
 
 ## Image credits
 
