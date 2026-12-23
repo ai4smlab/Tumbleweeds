@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tumbleweed 3-fold results</title>
+<title>Vision-based Tumbleweed Detection for Assisted and Automated Driving Systems: Supplementary Material</title>
 <meta name="claude:search" content="Results page for a tumbleweed detection benchmark: 40 object detectors and vision-language models scored on 114 road images in 3-fold validation. A ranking chart with intervals, folds and threshold rules, charts of misses against false boxes and of accuracy against GFLOPs, time and price, a viewer that draws any two models' boxes on every image, a sheet of all 40 models' boxes on 4 web photos, and a sortable table of every number. Highway-sign green header; like a model leaderboard with an image browser.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -207,12 +207,20 @@ figcaption b{display:flex;align-items:center;gap:8px;font-weight:800}
 .notes li{break-inside:avoid;margin:0 0 14px;max-width:70ch}
 .notes b{font-weight:800}
 .empty{color:var(--mut);padding:16px 0}
+.paper{text-align:center;padding-bottom:clamp(18px,2.6vw,28px);margin-bottom:clamp(18px,2.6vw,28px);border-bottom:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.paper h1{font-size:clamp(28px,3.8vw,44px);margin:0 auto 14px}
+.paper .au{font-size:clamp(18px,1.8vw,22px);font-weight:600;letter-spacing:.04em;margin:0 auto;max-width:none;opacity:.92}
+.finding{font-size:clamp(22px,2.6vw,30px);line-height:1.12;margin:0 0 10px}
 </style>
 </head>
 <body>
 <header class="band">
  <div class="wrap">
-  <h1>Claude Fable 5.2 scores highest; OWLv2 LoRA is the best model we trained</h1>
+  <div class="paper">
+   <h1>Vision-based Tumbleweed Detection for Assisted and Automated Driving Systems</h1>
+   <p class="au">Supplementary Material</p>
+  </div>
+  <h2 class="finding">Claude Fable 5.2 scores highest; OWLv2 LoRA is the best model we trained</h2>
   <p class="lede">40 models on the same 114 images, which hold 235 labelled tumbleweeds, validated in 3 folds. The order at the top is not settled: the 95% intervals of 11 other models overlap the leader's, and under two of the four threshold rules Gemini 4 Argon comes first.</p>
   <div class="keys">
    <div class="key"><b>0.843</b><span>Acc of Claude Fable 5.2, the highest. A hosted model, $21.32 per 1,000 images</span></div>
