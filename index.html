@@ -428,7 +428,7 @@ function labels(pts, want, box, avoid) {         // beside the mark; further out
 const dot = p => p.m.g === 'hosted' ? `<rect class="d hosted" x="${(p.x - 5).toFixed(1)}" y="${(p.y - 5).toFixed(1)}" width="10" height="10" rx="1.5"/>` : `<circle class="d ${p.m.g}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.m.g === 'zero' ? 4.5 : 5.5}"/>`;
 const hot = {};
 let touch = false, tapped = '';                  // on a touch screen the first tap names a mark, the second opens it
-addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; if (touch) hideTip(); }, true);
+addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; if (touch) hideTip(); if (!e.target.closest('.ch')) tapped = ''; }, true);
 function finish(id, W, H, body, pts, want, box, avoid = []) {   // names on the chart if all fit, else numbers and a key under it
   hideTip(); tapped = '';                        // they belong to the chart before
   const put = t => { want.forEach((p, i) => { p.t = t(p, i); }); return labels(pts, want, box, avoid); };
@@ -452,7 +452,7 @@ function err() {
 }
 const XD = {
   gf: {d: [4, 2000], tk: [[10, '10'], [100, '100'], [1000, '1,000']], n: 'GFLOPs', p: 'The 12 local models. For each number of GFLOPs, the dashed line shows the best Acc of the models that need no more than that; the models named are those where it rises.'},
-  t: {d: [.004, .25], tk: [[.005, '5 ms'], [.01, '10 ms'], [.03, '30 ms'], [.1, '100 ms']], n: 'Time per image', p: 'The 12 local models, all timed on the same GPU. For each time per image, the dashed line shows the best Acc of the models that need no more than that; the models named are those where it rises.'},
+  t: {d: [.004, .25], tk: [[.005, '5 ms'], [.01, '10 ms'], [.03, '30 ms'], [.1, '100 ms']], n: 'Time', p: 'The 12 local models, all timed on the same GPU. For each time per image, the dashed line shows the best Acc of the models that need no more than that; the models named are those where it rises.'},
   usd: {d: [.1, 30], tk: [[.1, '$0.10'], [1, '$1'], [10, '$10']], n: 'Price per 1,000 images', p: 'The 21 hosted models. For each price, the dashed line shows the best Acc of the models that cost no more than that; the models named are those where it rises.'}
 };
 function cost() {
