@@ -121,10 +121,8 @@ The paper is under review. Until it is published, please cite it as:
 ```bibtex
 @unpublished{alfarraj_khamis_tumbleweed_2026,
   title  = {A Comparative Study of Vision-Based Detectors for Tumbleweeds as Safety-Critical Road Hazards in Assisted and Automated Driving},
-  author = {Alfarraj, Motaz and Khamis, Alaa},
+  author = {Motaz Alfarraj and Alaa Khamis},
   year   = {2026},
-  note   = {Submitted to IEEE Transactions on Intelligent Transportation Systems,
-            Special Issue on Risk-Aware Perception and Scene Understanding for
-            Safety-Critical Intelligent Transportation Systems}
+  note   = {Submitted to IEEE Transactions on Intelligent Transportation Systems, Special Issue on Risk-Aware Perception and Scene Understanding for Safety-Critical Intelligent Transportation Systems}
 }
 ```
