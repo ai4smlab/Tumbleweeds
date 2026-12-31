@@ -19,9 +19,9 @@ Special Issue: Risk-Aware Perception and Scene Understanding for Safety-Critical
 
 <br>
 
-<a href="https://ai4smlab.github.io/Tumbleweeds/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Open%20the%20Interactive%20Dashboard-00629B?style=for-the-badge" alt="Open the Interactive Dashboard" height="44"></a>
+<a href="https://ai4smlab.github.io/Tumbleweeds/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Open%20the%20Interactive%20Dashboard-00629B?style=for-the-badge" alt="Open the Interactive Dashboard" height="60"></a>
 
-<p><b><a href="https://ai4smlab.github.io/Tumbleweeds/">ai4smlab.github.io/Tumbleweeds</a></b></p>
+
 
 </div>
 
